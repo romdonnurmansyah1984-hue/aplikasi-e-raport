@@ -1,0 +1,81 @@
+@import "tailwindcss";
+
+@layer base {
+  html {
+    -webkit-tap-highlight-color: transparent;
+  }
+}
+
+/* Custom Print Rules for Rapor SDN 3 GODOG */
+@media print {
+  @page {
+    size: A4 portrait;
+    margin: 12mm 15mm 15mm 15mm;
+  }
+
+  body {
+    background: #ffffff !important;
+    color: #000000 !important;
+    font-size: 11pt !important;
+  }
+
+  .no-print,
+  nav,
+  header,
+  aside,
+  footer,
+  .pwa-banner,
+  .toast-container,
+  button,
+  .floating-action {
+    display: none !important;
+  }
+
+  .print-only {
+    display: block !important;
+  }
+
+  .rapor-sheet {
+    box-shadow: none !important;
+    border: none !important;
+    width: 100% !important;
+    max-width: 100% !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    page-break-after: always;
+    break-after: page;
+  }
+
+  .rapor-sheet:last-child {
+    page-break-after: avoid;
+    break-after: avoid;
+  }
+
+  table {
+    border-collapse: collapse !important;
+    width: 100% !important;
+  }
+
+  th, td {
+    border: 1px solid #000000 !important;
+    color: #000000 !important;
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+  }
+
+  .rapor-header-border {
+    border-bottom: 3px double #000000 !important;
+  }
+}
+
+/* Horizontal scroll styling for mobile tables */
+.table-responsive {
+  width: 100%;
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+}
+
+/* Safe area padding for mobile notches */
+.safe-bottom {
+  padding-bottom: env(safe-area-inset-bottom, 16px);
+}

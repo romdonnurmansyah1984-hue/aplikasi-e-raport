@@ -1,0 +1,6 @@
+{
+  "name": "Rapor Digital SDN 3 Godog",
+  "description": "Aplikasi Rapor Digital Kurikulum Merdeka SDN 3 Godog Garut Tahun Ajaran 2026/2027 dengan olah nilai otomatis, impor-ekspor Excel, dan cetak rapor.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

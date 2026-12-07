@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <linearGradient id="grad1" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#1e40af;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#0284c7;stop-opacity:1" />
+    </linearGradient>
+    <linearGradient id="gold" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#f59e0b;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#d97706;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  <!-- Background with rounded corners -->
+  <rect width="512" height="512" rx="100" fill="url(#grad1)"/>
+  
+  <!-- Outer golden ring / badge -->
+  <circle cx="256" cy="230" r="160" fill="none" stroke="rgba(255,255,255,0.15)" stroke-width="8"/>
+  <circle cx="256" cy="230" r="140" fill="#ffffff" />
+  
+  <!-- Book / Rapor Graphic -->
+  <path d="M 180 280 C 220 270 250 278 256 290 C 262 278 292 270 332 280 L 332 180 C 292 170 262 178 256 190 C 250 178 220 170 180 180 Z" fill="#0284c7"/>
+  <path d="M 256 190 L 256 290" stroke="#ffffff" stroke-width="4"/>
+  <path d="M 190 205 Q 220 195 245 205" stroke="#ffffff" stroke-width="3" stroke-linecap="round"/>
+  <path d="M 190 225 Q 220 215 245 225" stroke="#ffffff" stroke-width="3" stroke-linecap="round"/>
+  <path d="M 190 245 Q 220 235 245 245" stroke="#ffffff" stroke-width="3" stroke-linecap="round"/>
+  
+  <path d="M 267 205 Q 292 195 322 205" stroke="#ffffff" stroke-width="3" stroke-linecap="round"/>
+  <path d="M 267 225 Q 292 215 322 225" stroke="#ffffff" stroke-width="3" stroke-linecap="round"/>
+  <path d="M 267 245 Q 292 235 322 245" stroke="#ffffff" stroke-width="3" stroke-linecap="round"/>
+
+  <!-- Tut Wuri Handayani / Graduation Cap Star -->
+  <polygon points="256,120 268,146 296,150 276,170 280,198 256,184 232,198 236,170 216,150 244,146" fill="url(#gold)"/>
+  
+  <!-- Banner SDN 3 GODOG -->
+  <rect x="76" y="380" width="360" height="64" rx="16" fill="#10b981"/>
+  <text x="256" y="422" font-family="Arial, Helvetica, sans-serif" font-size="28" font-weight="900" fill="#ffffff" text-anchor="middle" letter-spacing="1.5">SDN 3 GODOG</text>
+  <text x="256" y="466" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="bold" fill="#bae6fd" text-anchor="middle">RAPOR DIGITAL 2026/2027</text>
+</svg>
